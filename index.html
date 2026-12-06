@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Showcase</title>
+    <link rel="icon" type="image/png" href="./night.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Space Grotesk', sans-serif;
+            background: #f7f5f0;
+            color: #20201e;
+        }
+
+        header {
+            padding: 75px 8% 65px;
+            background: #20201e;
+            color: #f7f5f0;
+            text-align: left;
+        }
+
+        .header-label {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #c47dff;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.05;
+            max-width: 800px;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: -3px;
+        }
+
+        header h1 span {
+            color: #c47dff;
+        }
+
+        header p {
+            font-size: 16px;
+            margin-top: 22px;
+            color: #bcbab4;
+            max-width: 500px;
+            line-height: 1.6;
+        }
+
+        .gallery {
+            max-width: 1500px;
+            margin: 40px auto;
+            padding: 0 5vw;
+
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .student-card {
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e8e6e1;
+            box-shadow: 0 2px 8px #20201e08;
+            transition: transform 0.25s ease,
+                        box-shadow 0.25s ease;
+        }
+
+        .student-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px #20201e12;
+        }
+
+        .preview {
+            width: 100%;
+            height: 280px;
+            border: none;
+            display: block;
+            background: #f1f1f1;
+            pointer-events: none;
+        }
+
+        .card-info {
+            padding: 18px 18px 8px;
+        }
+
+        .card-info h2 {
+            font-size: 19px;
+            font-weight: 600;
+            margin: 0;
+            color: #20201e;
+        }
+
+        .card-link {
+            display: inline-block;
+            margin: 8px 18px 18px;
+            padding: 10px 15px;
+            background: #20201e;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .card-link:hover {
+            background: #c47dff;
+            color: #20201e;
+        }
+
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            .gallery {
+                padding: 0 15px;
+            }
+        }
+        @media (max-width: 1100px) {
+            .gallery {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 800px) {
+            .gallery {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-label">MIT SWE #HELLOWORLD · 2026</div>
+    <h1>Student Website<br>Showcase<span>.</span></h1>
+</header>
+
+<main class="gallery">
+
+    <!-- JESS -->
+    <div class="student-card">
+
+        <iframe class="preview"
+            src="students/jess/jess.html"
+            title="Jess's website preview">
+        </iframe>
+
+        <div class="card-info">
+            <h2>Jess</h2>
+        </div>
+
+        <a href="students/jess/jess.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card-link">
+            Open Website ↗
+        </a>
+
+    </div>
+
+    <!-- STUDENT 1 -->
+    <div class="student-card">
+
+        <iframe class="preview"
+            src="students/jess/jess.html"
+            title="Student 1's website preview">
+        </iframe>
+
+        <div class="card-info">
+            <h2>Student 1</h2>
+        </div>
+
+        <a href="students/student1/student1.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card-link">
+            Open Website ↗
+        </a>
+
+    </div>
+
+    <!-- STUDENT 2 -->
+    <div class="student-card">
+
+        <iframe class="preview"
+            src="students/jess/jess.html"
+            title="Student 2's website preview">
+        </iframe>
+
+        <div class="card-info">
+            <h2>Student 2</h2>
+        </div>
+
+        <a href="students/student2/student2.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card-link">
+            Open Website ↗
+        </a>
+
+    </div>
+
+    <!-- STUDENT 3 -->
+    <div class="student-card">
+
+        <iframe class="preview"
+            src="students/jess/jess.html"
+            title="Student 3's website preview">
+        </iframe>
+
+        <div class="card-info">
+            <h2>Student 3</h2>
+        </div>
+
+        <a href="students/student3/student3.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card-link">
+            Open Website ↗
+        </a>
+
+    </div>
+</main>
+
+</body>
+</html>
