@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Title and Buttons</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: "Courier New", Courier, monospace;
+    }
+
+    h1 {
+      margin-bottom: 24px;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .btn {
+      font-family: "Courier New", Courier, monospace;
+      padding: 12px 24px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #runaway-btn {
+      transition: top 0.2s ease, left 0.2s ease;
+    }
+
+    /* Custom Pop-Up Overlay & Box */
+    .popup-overlay {
+      display: none; /* Hidden by default */
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      justify-content: center;
+      align-items: center;
+      z-index: 100;
+    }
+
+    .popup-box {
+      background: #000000;
+      border: 2px solid #ffffff;
+      color: #ffffff;
+      padding: 24px 32px;
+      max-width: 320px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>WHAT COLOUR IS THE BACKRGOUND?</h1>
+
+  <div class="button-group">
+    <button class="btn" id="stationary-btn">WHITE</button>
+    <div id="btn-placeholder">
+      <button class="btn" id="runaway-btn">BLACK</button>
+    </div>
+  </div>
+
+  <!-- Custom Pop-Up Structure -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-box">
+      <p>INCORRECT!!!</p>
+      <button class="btn" id="close-popup">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const runawayBtn = document.getElementById('runaway-btn');
+    const placeholder = document.getElementById('btn-placeholder');
+    const stationaryBtn = document.getElementById('stationary-btn');
+    const popup = document.getElementById('popup');
+    const closePopup = document.getElementById('close-popup');
+
+    // Show pop-up every time "WHITE" is clicked
+    stationaryBtn.addEventListener('click', () => {
+      popup.style.display = 'flex';
+    });
+
+    // Hide pop-up when "Close" is clicked
+    closePopup.addEventListener('click', () => {
+      popup.style.display = 'none';
+    });
+
+    // Runaway button logic
+    runawayBtn.addEventListener('mouseover', () => {
+      if (runawayBtn.style.position !== 'absolute') {
+        const rect = runawayBtn.getBoundingClientRect();
+        // Lock the placeholder's dimensions so "WHITE" never moves
+        placeholder.style.width = `${rect.width}px`;
+        placeholder.style.height = `${rect.height}px`;
+
+        runawayBtn.style.position = 'absolute';
+        runawayBtn.style.left = `${rect.left}px`;
+        runawayBtn.style.top = `${rect.top}px`;
+      }
+
+      const maxX = window.innerWidth - runawayBtn.offsetWidth;
+      const maxY = window.innerHeight - runawayBtn.offsetHeight;
+
+      const randomX = Math.floor(Math.random() * maxX);
+      const randomY = Math.floor(Math.random() * maxY);
+
+      requestAnimationFrame(() => {
+        runawayBtn.style.left = `${randomX}px`;
+        runawayBtn.style.top = `${randomY}px`;
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang='en'>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial-scale-1.0">
+    <title>Logan's Weebsite</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="be">
+      <h1>Being Real</h1>
+      <p>Studying can be fun! But according to Ron Weasley? Another story...</p>
+      <a href="#ron" class="bebop">SEE THE MEME</a>
+    </header>
+    <nav class="navbar">
+      <a href="#about">About Ron</a>
+      <a href="#favorites">Ron's Favorites</a>
+      <a href="#media">Media</a>
+    </nav>
+    <main>
+      <section id="about" class="section">
+        <h2>About Ron</h2>
+        <p>Ron is a second-year student at Hogwarts School of Witchcraft and Wizardry.</p>
+      </section>
+      <section id="favorites" class="section">
+        <h2>Ron's Favorites</h2>
+        <div class="card-container">
+          <div class="card">
+            <h3>What Does Ron Like to Do?</h3>
+            <p>Ron spends his time outside, in his dorm, and with his friends. He can be very social and isn't much of an academic weapon.</p>
+          </div>
+        <div class="card">
+          <h3>What Does He Like to Eat?</h3>
+            <p>Ron is an omnivores like all wizards. This is what he likes:</p>
+            <ul>
+              <li>chicken</li>
+              <li>more chicken</li>
+              <li>lots more chicken</li>
+              <li>and shepherd's pie</li>
+            </ul>
+        </section>
+        <section id="media" class="section">
+          <h2></h2>
+          <div id="ron" class="feature-card">
+            <img src="https://external-preview.redd.it/who-comes-up-with-this-crap-v0-zQYTs_CTzxa8WJXIrcGNnYWQXXe7BX0r5HltB_KqwJI.jpg?auto=webp&s=332ec92c180e2508dc808bebde347ed314bcd62b" alt="HP Meme">
+          </div>
+      </section>
+    </main>
+    <footer>
+      <p>* made with mit swe workshop!!</p>
+    </footer>
+   <button id="ron"></button>
+    <script>
+      const button = document.getElementById("ron");
+
+      button.addEventListener("click", function() {
+        window.alert("Hello! You clicked the button.");
+      });
+    </script>
+  </body>
+</html>

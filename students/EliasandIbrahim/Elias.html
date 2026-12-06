@@ -1,0 +1,59 @@
+<!-- blank html canvas -->
+<!DOCTYPE html>
+
+<html lang='en'>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Application!</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header class="hero">
+      <h1>LeSunshine</h1>
+
+      <p>Our favorite meme is LeSunshine. LeBron is the best basketball player ever !</p>
+      <a href="#favorites" class="hero-button">Explore</a>
+    </header>
+
+    <nav class="navbar">
+      <a href="#about">Why LeSunshine?</a>
+    </nav>
+
+    <main>
+      <section id="about" class="section">
+        <h2>Why is the meme great?</h2>
+        <ol>
+          <li>LeSunshine has the most points scored ever</li>
+          <li>He is still playing at 42</li>
+          <li>Top 3 high school players ever</li>
+      </ol>
+      </section>
+
+
+        <div class="card-container">
+          <div class="card">
+          </div>
+          <div class="card">
+          </div>
+        </div>
+      </section>
+
+      <section id="media" class="section">
+        <h2>Here is LeSunshine!</h2>
+        <div class="feature-card">
+          <img
+            src="data:image/webp;base64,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"
+            alt="LeSunshine">
+        </div>
+        <div class="feature-text">
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+    </footer>
+  </body>
+</html>
